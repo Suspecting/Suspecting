@@ -133,9 +133,9 @@ An authorized web-security triage scanner focused on scope control, passive-firs
 
 ## 📊 GitHub Stats
 
-![Prakhar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Suspecting\&show_icons=true\&theme=tokyonight\&hide_border=true)
+![Prakhar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Suspecting&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800&v=cloudsec-v3)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Suspecting\&layout=compact\&theme=tokyonight\&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Suspecting&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800&v=cloudsec-v3)
 
 ---
 
