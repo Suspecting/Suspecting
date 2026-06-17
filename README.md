@@ -1,20 +1,20 @@
 # Hi, I'm Prakhar Shakya 👋
 
-**Cybersecurity Student | Malware Analysis | Web Application Security | Cloud Security Fundamentals**
+**Cybersecurity Student | Malware Analysis | Web Application Security | Cloud Security | Security Automation**
 
 I am a B.Tech CSE Cybersecurity student focused on building practical security tools, learning through controlled labs, and documenting defensive cybersecurity workflows.
 
-My current focus areas include malware analysis, web application security, bug bounty methodology, vulnerability triage, threat investigation, network security, and Python-based security automation.
+My current focus areas include malware analysis, web application security, cloud security auditing, bug bounty methodology, vulnerability triage, threat investigation, network security, and Python-based security automation.
 
 ---
 
 ## 🔐 About Me
 
 * 🎓 B.Tech CSE: Cybersecurity student at Lloyd Institute of Engineering & Technology
-* 🛡️ Interested in Malware Analysis, Web Security, Threat Investigation, and Cloud Security
-* 🧪 Building hands-on cybersecurity projects using Python, Kali Linux, YARA, Wireshark, Nmap, and VirtualBox
-* 📚 Learning AWS Security, Threat Intelligence, Web Application Security, and Security Automation
-* 🎯 Open to Cybersecurity Internships, Security Analyst Intern roles, and entry-level cybersecurity opportunities
+* 🛡️ Interested in Malware Analysis, Web Security, Cloud Security, Threat Investigation, and Defensive Security Engineering
+* 🧪 Building hands-on cybersecurity projects using Python, Kali Linux, YARA, Wireshark, Nmap, VirtualBox, AWS, FastAPI, and Electron
+* 📚 Learning AWS Security, Threat Intelligence, Web Application Security, Security Automation, and Cloud Misconfiguration Analysis
+* 🎯 Open to Cybersecurity Internships, Security Analyst Intern roles, Cloud Security Intern roles, and entry-level cybersecurity opportunities
 
 ---
 
@@ -22,7 +22,11 @@ My current focus areas include malware analysis, web application security, bug b
 
 ### Cybersecurity
 
-`Malware Analysis` `Web Application Security` `Vulnerability Assessment` `Threat Analysis` `Network Security` `Digital Forensics` `Incident Response` `Bug Bounty Methodology` `Security Testing`
+`Malware Analysis` `Web Application Security` `Cloud Security` `Vulnerability Assessment` `Threat Analysis` `Network Security` `Digital Forensics` `Incident Response` `Bug Bounty Methodology` `Security Testing`
+
+### Cloud Security
+
+`AWS IAM` `AWS S3` `AWS EC2` `AWS CloudTrail` `AWS CLI` `Read-Only Cloud Auditing` `Security Misconfiguration Detection` `Cloud Security Reporting`
 
 ### Tools & Platforms
 
@@ -30,15 +34,45 @@ My current focus areas include malware analysis, web application security, bug b
 
 ### Programming & Automation
 
-`Python` `Bash` `C++` `SQL` `JavaScript` `HTML` `CSS` `Flask` `BeautifulSoup`
+`Python` `Bash` `C++` `SQL` `JavaScript` `HTML` `CSS` `Flask` `FastAPI` `BeautifulSoup` `Boto3`
 
 ### Security Engineering
 
-`Static Analysis` `PE Analysis` `Risk Scoring` `CLI Tool Development` `JSON Reporting` `HTML Reporting` `Markdown Reporting` `Scope-Controlled Scanning`
+`Static Analysis` `PE Analysis` `Risk Scoring` `CLI Tool Development` `Desktop App Packaging` `JSON Reporting` `HTML Reporting` `Markdown Reporting` `Scope-Controlled Scanning`
 
 ---
 
 ## 🚀 Featured Projects
+
+### ☁️ CloudSec Auditor — AWS Security Misconfiguration Scanner
+
+A defensive cloud security auditing tool that checks AWS environments for common security misconfigurations using local AWS CLI profiles and read-only access.
+
+CloudSec Auditor includes a polished desktop application, auto-starting FastAPI backend, real AWS security checks, and audit-ready report generation.
+
+**Key Features**
+
+* Real read-only AWS security scanning
+* Local AWS CLI profile support
+* IAM password policy checks
+* IAM MFA visibility checks
+* IAM access key age review
+* S3 public access checks
+* S3 encryption checks
+* S3 versioning checks
+* EC2 public SSH/RDP exposure checks
+* CloudTrail logging checks
+* Risk scoring and finding severity classification
+* JSON, HTML, and Markdown report generation
+* Electron desktop app with bundled backend
+* Linux AppImage build
+* Windows installer and portable EXE builds
+
+**Tech Stack:** `Python` `FastAPI` `Boto3` `AWS CLI` `Electron` `React` `Vite` `Tailwind CSS` `PyInstaller` `Electron Builder` `JSON` `HTML` `Markdown`
+
+🔗 Repository: [CloudSec Auditor](https://github.com/Suspecting/CloudSec-Auditor)
+
+---
 
 ### 🛡️ MalwareScope — Malware Analysis Sandbox
 
