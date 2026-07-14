@@ -4,7 +4,7 @@
 
 I am a B.Tech CSE Cybersecurity student focused on building practical security tools, learning through controlled labs, and documenting defensive cybersecurity workflows.
 
-My current focus areas include malware analysis, web application security, cloud security auditing, bug bounty methodology, vulnerability triage, threat investigation, network security, and Python-based security automation.
+My current focus areas include malware analysis, web application security, cloud security auditing, bug bounty methodology, vulnerability triage, threat investigation, network security, and Python/Node-based security automation.
 
 ---
 
@@ -12,7 +12,7 @@ My current focus areas include malware analysis, web application security, cloud
 
 * 🎓 B.Tech CSE: Cybersecurity student at Lloyd Institute of Engineering & Technology
 * 🛡️ Interested in Malware Analysis, Web Security, Cloud Security, Threat Investigation, and Defensive Security Engineering
-* 🧪 Building hands-on cybersecurity projects using Python, Kali Linux, YARA, Wireshark, Nmap, VirtualBox, AWS, FastAPI, and Electron
+* 🧪 Building hands-on cybersecurity projects using Python, Node.js, Kali Linux, YARA, Wireshark, Nmap, VirtualBox, AWS, FastAPI, and Electron
 * 📚 Learning AWS Security, Threat Intelligence, Web Application Security, Security Automation, and Cloud Misconfiguration Analysis
 * 🎯 Open to Cybersecurity Internships, Security Analyst Intern roles, Cloud Security Intern roles, and entry-level cybersecurity opportunities
 
@@ -22,7 +22,7 @@ My current focus areas include malware analysis, web application security, cloud
 
 ### Cybersecurity
 
-`Malware Analysis` `Web Application Security` `Cloud Security` `Vulnerability Assessment` `Threat Analysis` `Network Security` `Digital Forensics` `Incident Response` `Bug Bounty Methodology` `Security Testing`
+`Malware Analysis` `Web Application Security` `Cloud Security` `Vulnerability Assessment` `Threat Analysis` `Network Security` `Digital Forensics` `Incident Response` `Bug Bounty Methodology` `Security Testing` `WAF Development`
 
 ### Cloud Security
 
@@ -34,7 +34,7 @@ My current focus areas include malware analysis, web application security, cloud
 
 ### Programming & Automation
 
-`Python` `Bash` `C++` `SQL` `JavaScript` `HTML` `CSS` `Flask` `FastAPI` `BeautifulSoup` `Boto3`
+`Python` `Node.js` `Bash` `C++` `SQL` `JavaScript` `HTML` `CSS` `Flask` `FastAPI` `Express` `SQLite` `BeautifulSoup` `Boto3`
 
 ### Security Engineering
 
@@ -43,6 +43,26 @@ My current focus areas include malware analysis, web application security, cloud
 ---
 
 ## 🚀 Featured Projects
+
+### 🛡️ SuspectingWAF — Self-Hosted Web Application Firewall & Reverse Proxy
+
+A high-performance, locally hosted Web Application Firewall (WAF) and reverse proxy developed from the ground up to protect vulnerable backend web applications from sophisticated cyber attacks.
+
+**Key Features**
+
+* Custom Inspection Engine with Regex + Structural Anomaly Detection
+* Blocks OWASP Top 10 vulnerabilities (SQLi, XSS, SSRF, Command Injection, etc.)
+* Zero-latency in-memory caching engine synced with local SQLite
+* Advanced bot detection and dynamic per-IP sliding window rate limiting
+* Smart cookie handling and automated security header injection (CSP, X-Frame-Options)
+* SPA and NextAuth compatible architecture
+* Beautiful, interactive management dashboard for real-time monitoring and configuration
+
+**Tech Stack:** `Node.js` `Express` `SQLite` `HTML` `CSS` `JavaScript` `JWT`
+
+🔗 Repository: [SuspectingWAF](https://github.com/Suspecting/SuspectingWAF)
+
+---
 
 ### ☁️ CloudSec Auditor — AWS Security Misconfiguration Scanner
 
