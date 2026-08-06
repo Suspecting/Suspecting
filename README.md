@@ -60,7 +60,6 @@ A high-performance, locally hosted Web Application Firewall (WAF) and reverse pr
 
 **Tech Stack:** `Node.js` `Express` `SQLite` `HTML` `CSS` `JavaScript` `JWT`
 
-🔗 Repository: [SuspectingWAF](https://github.com/Suspecting/SuspectingWAF)
 
 ---
 
